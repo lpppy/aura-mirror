@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // MediaPipe's checked-in Emscripten runtime is a vendor build artifact.
+    "public/wasm/**",
   ]),
 ]);
 

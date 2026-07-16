@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AURA MIRROR
 
-## Getting Started
+移动端优先的互动“灵魂显影镜”。通过本地摄像头手势识别控制粒子效果，并生成可保存、分享的 3:4 气场海报。
 
-First, run the development server:
+完整的安装、操作、手机测试和常见问题说明见 [USAGE.md](./USAGE.md)。
+
+## 本地运行
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+打开 [http://localhost:3000](http://localhost:3000)。摄像头在 localhost 可用；手机真机测试需要部署到 HTTPS 环境。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+实时页面会识别 `Open_Palm`、`Closed_Fist` 和 `Victory`。模型与 WASM 均由项目本地提供，不依赖运行时 CDN。
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- 张开手掌：从掌心持续释放粒子。
+- 握拳：粒子向掌心收束、聚能。
+- 比耶：触发三秒倒计时并生成 1080 × 1440 海报。
 
-## Learn More
+## 检查
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+pnpm lint
+pnpm build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+产品边界与验收标准见 `SPEC.md`，开发进度见 `TASKS.md`。
