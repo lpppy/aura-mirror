@@ -2,6 +2,10 @@
 
 移动端优先的互动“灵魂显影镜”。通过本地摄像头手势识别控制粒子效果，并生成可保存、分享的 3:4 气场海报。
 
+<p align="center">
+  <img src="./docs/aura-mirror-preview.png" alt="AURA MIRROR 移动端效果预览" width="390" />
+</p>
+
 完整的安装、操作、手机测试和常见问题说明见 [USAGE.md](./USAGE.md)。
 
 ## 本地运行
